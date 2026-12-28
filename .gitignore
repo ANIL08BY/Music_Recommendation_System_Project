@@ -1,0 +1,31 @@
+# Byte-compiled / önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook kontrol noktaları
+.ipynb_checkpoints/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+ENV/
+
+# Yerel model ve büyük veri dosyaları (Hugging Face üzerinden çekilir)
+saved_models_books/
+saved_models_mba/
+saved_models_music/
+*.joblib
+*.pkl
+*.csv
+*.zip
+
+# Streamlit yerel gizli anahtarları
+.streamlit/secrets.toml
+
+# İşletim sistemi ve IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
